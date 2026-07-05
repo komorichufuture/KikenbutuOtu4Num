@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>危険物乙4 数値暗記問題集</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Hiragino Sans', 'Meiryo', sans-serif; background: #f5f5f0; color: #222; line-height: 1.7; }
+  .container { max-width: 860px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 1.5rem; text-align: center; color: #b91c1c; border-bottom: 3px solid #b91c1c; padding-bottom: 10px; margin-bottom: 6px; }
+  .subtitle { text-align: center; color: #666; font-size: 0.9rem; margin-bottom: 28px; }
+  h2.chapter { font-size: 1.1rem; background: #b91c1c; color: #fff; padding: 8px 14px; border-radius: 6px; margin: 32px 0 16px; }
+  .q-block { background: #fff; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px; overflow: hidden; }
+  .q-header { background: #1e40af; color: #fff; padding: 8px 16px; font-weight: bold; font-size: 0.95rem; display: flex; justify-content: space-between; align-items: center; }
+  .q-body { padding: 14px 16px; }
+  .q-text { margin-bottom: 12px; }
+  .toggle-btn { background: #fff; color: #1e40af; border: none; padding: 6px 14px; border-radius: 4px; cursor: pointer; font-size: 0.85rem; font-weight: bold; white-space: nowrap; flex-shrink: 0; }
+  .toggle-btn:hover { background: #dbeafe; }
+  .answer { display: none; border-top: 2px dashed #f97316; margin-top: 12px; padding-top: 12px; }
+  .answer.open { display: block; }
+  .answer-label { color: #b91c1c; font-weight: bold; margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.9rem; }
+  th { background: #e0e7ff; padding: 7px 10px; border: 1px solid #c7d2fe; text-align: left; }
+  td { padding: 7px 10px; border: 1px solid #ddd; }
+  tr:nth-child(even) td { background: #f8f8ff; }
+  .ans-val { color: #b91c1c; font-weight: bold; }
+  .tip { background: #fef9c3; border-left: 4px solid #eab308; padding: 8px 12px; border-radius: 0 6px 6px 0; margin: 10px 0; font-size: 0.88rem; }
+  ol, ul { padding-left: 1.4em; }
+  li { margin: 4px 0; }
+  .early-table { background: #fff; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; margin-top: 8px; }
+  .early-table th { background: #1e40af; color: #fff; }
+  .copy-all-btn { display: block; margin: 0 auto 16px; background: #059669; color: #fff; border: none; padding: 10px 28px; border-radius: 6px; cursor: pointer; font-size: 1rem; font-weight: bold; }
+  .copy-all-btn:hover { background: #047857; }
+  .toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%); background: #1e40af; color: #fff; padding: 10px 24px; border-radius: 20px; font-size: 0.9rem; opacity: 0; transition: opacity 0.3s; pointer-events: none; z-index: 99; }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>危険物乙4 数値暗記問題集</h1>
+  <p class="subtitle">～試験頻出の数値を完全網羅 全37問（小問約80問）～</p>
+
+  <button class="copy-all-btn" onclick="copyAll()">📋 全文をテキストコピー</button>
+
+  <!-- 第1章 -->
+  <h2 class="chapter">第1章：指定数量・類別</h2>
+
+  <div class="q-block">
+    <div class="q-header">
+      <span>Q1　第4類危険物の指定数量</span>
+      <button class="toggle-btn" onclick="toggle(this)">解答を見る</button>
+    </div>
+    <div class="q-body">
+      <div class="q-text">第4類危険物の指定数量を答えよ。</div>
+      <table>
+        <tr><th>品名</th><th>指定数量</th></tr>
+        <tr><td>特殊引火物</td><td>? L</td></tr>
+        <tr><td>第一石油類（非水溶性）</td><td>? L</td></tr>
+        <tr><td>第一石油類（水溶性）</td><td>? L</td></tr>
+        <tr><td>アルコール類</td><td>? L</td></tr>
+        <tr><td>第二石油類（非水溶性）</td><td>? L</td></tr>
+        <tr><td>第二石油類（水溶性）</td><td>? L</td></tr>
+        <tr><td>第三石油類（非水溶性）</td><td>? L</td></tr>
+        <tr><td>第三石油類（水溶性）</td><td>? L</td></tr>
+        <tr><td>第四石油類</td><td>? L</td></tr>
+        <tr><td>動植物油類</td><td>? L</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>品名</th><th>指定数量</th></tr>
+          <tr><td>特殊引火物</td><td class="ans-val">50 L</td></tr>
+          <tr><td>第一石油類（非水溶性）</td><td class="ans-val">200 L</td></tr>
+          <tr><td>第一石油類（水溶性）</td><td class="ans-val">400 L</td></tr>
+          <tr><td>アルコール類</td><td class="ans-val">400 L</td></tr>
+          <tr><td>第二石油類（非水溶性）</td><td class="ans-val">1,000 L</td></tr>
+          <tr><td>第二石油類（水溶性）</td><td class="ans-val">2,000 L</td></tr>
+          <tr><td>第三石油類（非水溶性）</td><td class="ans-val">2,000 L</td></tr>
+          <tr><td>第三石油類（水溶性）</td><td class="ans-val">4,000 L</td></tr>
+          <tr><td>第四石油類</td><td class="ans-val">6,000 L</td></tr>
+          <tr><td>動植物油類</td><td class="ans-val">10,000 L</td></tr>
+        </table>
+        <div class="tip">💡 暗記法：50→200→400→400→1000→2000→2000→4000→6000→10000<br>水溶性は非水溶性の <strong>2倍</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header">
+      <span>Q2　主な危険物の指定数量</span>
+      <button class="toggle-btn" onclick="toggle(this)">解答を見る</button>
+    </div>
+    <div class="q-body">
+      <div class="q-text">次の危険物の指定数量を答えよ。</div>
+      <ol>
+        <li>ガソリン（非水溶性第一石油類）</li>
+        <li>灯油（非水溶性第二石油類）</li>
+        <li>重油（非水溶性第三石油類）</li>
+        <li>エタノール（アルコール類）</li>
+        <li>ジエチルエーテル（特殊引火物）</li>
+        <li>軽油（非水溶性第二石油類）</li>
+      </ol>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>ガソリン：<span class="ans-val">200 L</span></li>
+          <li>灯油：<span class="ans-val">1,000 L</span></li>
+          <li>重油：<span class="ans-val">2,000 L</span></li>
+          <li>エタノール：<span class="ans-val">400 L</span></li>
+          <li>ジエチルエーテル：<span class="ans-val">50 L</span></li>
+          <li>軽油：<span class="ans-val">1,000 L</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header">
+      <span>Q3　倍数計算</span>
+      <button class="toggle-btn" onclick="toggle(this)">解答を見る</button>
+    </div>
+    <div class="q-body">
+      <div class="q-text">ガソリン 400 L・灯油 2,000 L を同一場所に貯蔵した場合、指定数量の倍数はいくらか？</div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ul>
+          <li>ガソリン倍数：400 ÷ 200 = <span class="ans-val">2倍</span></li>
+          <li>灯油倍数：2,000 ÷ 1,000 = <span class="ans-val">2倍</span></li>
+          <li>合計倍数：2 + 2 = <span class="ans-val">4倍</span></li>
+        </ul>
+        <div class="tip">※ 指定数量の倍数が <strong>1以上</strong> で危険物として規制対象</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第2章 -->
+  <h2 class="chapter">第2章：引火点・発火点・沸点</h2>
+
+  <div class="q-block">
+    <div class="q-header">
+      <span>Q4　代表的な危険物の引火点</span>
+      <button class="toggle-btn" onclick="toggle(this)">解答を見る</button>
+    </div>
+    <div class="q-body">
+      <div class="q-text">代表的な危険物の引火点を答えよ。</div>
+      <table>
+        <tr><th>物質</th><th>引火点</th></tr>
+        <tr><td>ガソリン</td><td>?</td></tr>
+        <tr><td>灯油</td><td>?</td></tr>
+        <tr><td>軽油</td><td>?</td></tr>
+        <tr><td>重油（1種）</td><td>?</td></tr>
+        <tr><td>エタノール</td><td>?</td></tr>
+        <tr><td>メタノール</td><td>?</td></tr>
+        <tr><td>アセトン</td><td>?</td></tr>
+        <tr><td>ジエチルエーテル</td><td>?</td></tr>
+        <tr><td>ベンゼン</td><td>?</td></tr>
+        <tr><td>トルエン</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>物質</th><th>引火点</th></tr>
+          <tr><td>ガソリン</td><td class="ans-val">－40℃以下</td></tr>
+          <tr><td>灯油</td><td class="ans-val">40℃以上</td></tr>
+          <tr><td>軽油</td><td class="ans-val">45℃以上</td></tr>
+          <tr><td>重油（1種）</td><td class="ans-val">60℃以上</td></tr>
+          <tr><td>エタノール</td><td class="ans-val">13℃</td></tr>
+          <tr><td>メタノール</td><td class="ans-val">11℃</td></tr>
+          <tr><td>アセトン</td><td class="ans-val">－20℃</td></tr>
+          <tr><td>ジエチルエーテル</td><td class="ans-val">－45℃</td></tr>
+          <tr><td>ベンゼン</td><td class="ans-val">－11℃</td></tr>
+          <tr><td>トルエン</td><td class="ans-val">4℃</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header">
+      <span>Q5　代表的な危険物の発火点</span>
+      <button class="toggle-btn" onclick="toggle(this)">解答を見る</button>
+    </div>
+    <div class="q-body">
+      <div class="q-text">代表的な危険物の発火点を答えよ。</div>
+      <table>
+        <tr><th>物質</th><th>発火点</th></tr>
+        <tr><td>ガソリン</td><td>?</td></tr>
+        <tr><td>灯油</td><td>?</td></tr>
+        <tr><td>軽油</td><td>?</td></tr>
+        <tr><td>重油</td><td>?</td></tr>
+        <tr><td>エタノール</td><td>?</td></tr>
+        <tr><td>ジエチルエーテル</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>物質</th><th>発火点</th></tr>
+          <tr><td>ガソリン</td><td class="ans-val">約300℃</td></tr>
+          <tr><td>灯油</td><td class="ans-val">約220℃</td></tr>
+          <tr><td>軽油</td><td class="ans-val">約220℃</td></tr>
+          <tr><td>重油</td><td class="ans-val">250～380℃</td></tr>
+          <tr><td>エタノール</td><td class="ans-val">約363℃</td></tr>
+          <tr><td>ジエチルエーテル</td><td class="ans-val">約160℃</td></tr>
+        </table>
+        <div class="tip">💡 ジエチルエーテルは引火点が最も低く（－45℃）、発火点も低い（160℃）→ 特に危険</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header">
+      <span>Q6　引火点による石油類の分類</span>
+      <button class="toggle-btn" onclick="toggle(this)">解答を見る</button>
+    </div>
+    <div class="q-body">
+      <div class="q-text">引火点による石油類の分類を答えよ。</div>
+      <table>
+        <tr><th>石油類</th><th>引火点の範囲</th></tr>
+        <tr><td>第一石油類</td><td>?</td></tr>
+        <tr><td>第二石油類</td><td>?</td></tr>
+        <tr><td>第三石油類</td><td>?</td></tr>
+        <tr><td>第四石油類</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>石油類</th><th>引火点の範囲</th></tr>
+          <tr><td>第一石油類</td><td class="ans-val">21℃未満</td></tr>
+          <tr><td>第二石油類</td><td class="ans-val">21℃以上70℃未満</td></tr>
+          <tr><td>第三石油類</td><td class="ans-val">70℃以上200℃未満</td></tr>
+          <tr><td>第四石油類</td><td class="ans-val">200℃以上250℃未満</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第3章 -->
+  <h2 class="chapter">第3章：燃焼範囲（爆発限界）</h2>
+
+  <div class="q-block">
+    <div class="q-header">
+      <span>Q7　代表的な危険物の燃焼範囲</span>
+      <button class="toggle-btn" onclick="toggle(this)">解答を見る</button>
+    </div>
+    <div class="q-body">
+      <div class="q-text">代表的な危険物の燃焼範囲（爆発限界）を答えよ。</div>
+      <table>
+        <tr><th>物質</th><th>下限値（%）</th><th>上限値（%）</th></tr>
+        <tr><td>ガソリン</td><td>?</td><td>?</td></tr>
+        <tr><td>灯油</td><td>?</td><td>?</td></tr>
+        <tr><td>エタノール</td><td>?</td><td>?</td></tr>
+        <tr><td>メタノール</td><td>?</td><td>?</td></tr>
+        <tr><td>アセトン</td><td>?</td><td>?</td></tr>
+        <tr><td>ジエチルエーテル</td><td>?</td><td>?</td></tr>
+        <tr><td>ベンゼン</td><td>?</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>物質</th><th>下限値（%）</th><th>上限値（%）</th></tr>
+          <tr><td>ガソリン</td><td class="ans-val">1.4</td><td class="ans-val">7.6</td></tr>
+          <tr><td>灯油</td><td class="ans-val">1.1</td><td class="ans-val">6.0</td></tr>
+          <tr><td>エタノール</td><td class="ans-val">3.3</td><td class="ans-val">19</td></tr>
+          <tr><td>メタノール</td><td class="ans-val">6.0</td><td class="ans-val">36.5</td></tr>
+          <tr><td>アセトン</td><td class="ans-val">2.5</td><td class="ans-val">13</td></tr>
+          <tr><td>ジエチルエーテル</td><td class="ans-val">1.9</td><td class="ans-val">48</td></tr>
+          <tr><td>ベンゼン</td><td class="ans-val">1.2</td><td class="ans-val">7.8</td></tr>
+        </table>
+        <div class="tip">💡 上限が高い = 燃焼範囲が広い = より危険<br>ジエチルエーテル・メタノールは特に燃焼範囲が広い</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第4章 -->
+  <h2 class="chapter">第4章：貯蔵・取扱い基準の数値</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q8　少量危険物・設置義務の倍数</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text">
+        <ol>
+          <li>少量危険物の基準倍数は？</li>
+          <li>指定数量の倍数が（　）以上で製造所等の設置が必要か？</li>
+        </ol>
+      </div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">指定数量の1/5以上、1倍未満</span> → 少量危険物（市町村条例による規制）</li>
+          <li><span class="ans-val">指定数量の1倍以上</span> → 消防法による製造所等の設置義務</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q9　屋内貯蔵所の基準</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>延床面積の上限は？</li><li>軒高の上限は？</li><li>窓・出入口のガラスは何を使用するか？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">1,000 m²以下</span></li>
+          <li><span class="ans-val">6 m未満</span></li>
+          <li><span class="ans-val">網入りガラス</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q10　屋外タンク貯蔵所の防油堤</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>防油堤の容量はタンク容量の何%以上か？</li><li>防油堤の高さは？</li><li>防油堤内のタンク数の上限（原則）は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">110%以上</span>（2基以上の場合は最大容量タンクの110%以上）</li>
+          <li><span class="ans-val">0.5 m以上</span></li>
+          <li><span class="ans-val">10基以下</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q11　地下タンク貯蔵所</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>タンク外面からタンク室内壁までの距離は？</li><li>タンク室の地盤面からの深さは？（タンク頂部）</li><li>タンクの外面保護に使う材料は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">0.1 m以上</span></li>
+          <li><span class="ans-val">0.6 m以上</span></li>
+          <li><span class="ans-val">厚さ0.3 mm以上のエポキシ樹脂等の被覆</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q12　移動タンク貯蔵所</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>タンクの容量上限は？</li><li>間仕切りは何 kL ごとに設けるか？</li><li>安全装置の作動圧力は常用圧力の何倍以下か？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">30,000 L（30 kL）以下</span></li>
+          <li><span class="ans-val">4,000 L（4 kL）以下ごと</span></li>
+          <li><span class="ans-val">常用圧力の1.5倍以下</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第5章 -->
+  <h2 class="chapter">第5章：保安距離・保有空地</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q13　製造所の保安距離</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text">製造所から各対象物までの保安距離を答えよ。</div>
+      <table>
+        <tr><th>対象物</th><th>保安距離</th></tr>
+        <tr><td>一般住宅</td><td>?</td></tr>
+        <tr><td>学校・病院・劇場（300人以上収容）</td><td>?</td></tr>
+        <tr><td>文化財（重文等）</td><td>?</td></tr>
+        <tr><td>高圧ガス施設</td><td>?</td></tr>
+        <tr><td>特別高圧架空電線（7,000V超50,000V以下）</td><td>?</td></tr>
+        <tr><td>特別高圧架空電線（50,000V超）</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>対象物</th><th>保安距離</th></tr>
+          <tr><td>一般住宅</td><td class="ans-val">10 m以上</td></tr>
+          <tr><td>学校・病院・劇場（300人以上収容）</td><td class="ans-val">30 m以上</td></tr>
+          <tr><td>文化財（重文等）</td><td class="ans-val">50 m以上</td></tr>
+          <tr><td>高圧ガス施設</td><td class="ans-val">20 m以上</td></tr>
+          <tr><td>特別高圧架空電線（7,000V超50,000V以下）</td><td class="ans-val">3 m以上</td></tr>
+          <tr><td>特別高圧架空電線（50,000V超）</td><td class="ans-val">5 m以上</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q14　製造所の保有空地</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <table>
+        <tr><th>指定数量の倍数</th><th>保有空地</th></tr>
+        <tr><td>10倍以下</td><td>?</td></tr>
+        <tr><td>10倍超</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>指定数量の倍数</th><th>保有空地</th></tr>
+          <tr><td>10倍以下</td><td class="ans-val">3 m以上</td></tr>
+          <tr><td>10倍超</td><td class="ans-val">5 m以上</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q15　屋内貯蔵所の保有空地</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <table>
+        <tr><th>指定数量の倍数</th><th>保有空地</th></tr>
+        <tr><td>5倍以下</td><td>?</td></tr>
+        <tr><td>5倍超10倍以下</td><td>?</td></tr>
+        <tr><td>10倍超20倍以下</td><td>?</td></tr>
+        <tr><td>20倍超50倍以下</td><td>?</td></tr>
+        <tr><td>50倍超200倍以下</td><td>?</td></tr>
+        <tr><td>200倍超</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>指定数量の倍数</th><th>保有空地</th></tr>
+          <tr><td>5倍以下</td><td class="ans-val">不要（耐火構造の場合）</td></tr>
+          <tr><td>5倍超10倍以下</td><td class="ans-val">1 m以上</td></tr>
+          <tr><td>10倍超20倍以下</td><td class="ans-val">2 m以上</td></tr>
+          <tr><td>20倍超50倍以下</td><td class="ans-val">3 m以上</td></tr>
+          <tr><td>50倍超200倍以下</td><td class="ans-val">5 m以上</td></tr>
+          <tr><td>200倍超</td><td class="ans-val">10 m以上</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第6章 -->
+  <h2 class="chapter">第6章：消火設備の基準数値</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q16　消火設備の設置が必要な倍数</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <table>
+        <tr><th>製造所等</th><th>第1〜3種</th><th>第4〜5種</th></tr>
+        <tr><td>製造所</td><td>?倍以上</td><td>?倍以上</td></tr>
+        <tr><td>屋内貯蔵所</td><td>?倍以上</td><td>?倍以上</td></tr>
+        <tr><td>屋外タンク貯蔵所</td><td>?倍以上</td><td>?倍以上</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>製造所等</th><th>第1〜3種</th><th>第4〜5種</th></tr>
+          <tr><td>製造所</td><td class="ans-val">100倍以上</td><td class="ans-val">10倍以上</td></tr>
+          <tr><td>屋内貯蔵所</td><td class="ans-val">150倍以上</td><td class="ans-val">10倍以上</td></tr>
+          <tr><td>屋外タンク貯蔵所</td><td class="ans-val">100倍以上</td><td class="ans-val">10倍以上</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q17　消火器の歩行距離基準</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>製造所・一般取扱所での歩行距離</li><li>屋内貯蔵所での歩行距離</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol><li><span class="ans-val">20 m以下</span></li><li><span class="ans-val">20 m以下</span></li></ol>
+        <div class="tip">💡 いずれも <strong>20 m以下</strong> を基本として覚える</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第7章 -->
+  <h2 class="chapter">第7章：危険物取扱者・保安体制</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q18　危険物保安監督者</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>保安監督者になれる危険物取扱者の実務経験年数は？</li><li>選任・解任の届出は何日以内か？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol><li><span class="ans-val">6ヶ月以上</span></li><li><span class="ans-val">遅滞なく（14日以内）</span></li></ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q19　保安検査・定期点検</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>屋外タンク貯蔵所の保安検査周期（岩盤タンク以外）は？</li><li>定期点検の周期は？</li><li>定期点検記録の保存期間は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">8年に1回</span>（岩盤タンクは1年に1回、海上タンクは5年に1回）</li>
+          <li><span class="ans-val">1年に1回以上</span></li>
+          <li><span class="ans-val">3年間</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q20　予防規程の作成が必要な倍数</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <table>
+        <tr><th>製造所等</th><th>倍数</th></tr>
+        <tr><td>製造所</td><td>?倍以上</td></tr>
+        <tr><td>屋内貯蔵所</td><td>?倍以上</td></tr>
+        <tr><td>屋外タンク貯蔵所</td><td>?倍以上</td></tr>
+        <tr><td>屋外貯蔵所</td><td>?倍以上</td></tr>
+        <tr><td>給油取扱所</td><td>?</td></tr>
+        <tr><td>一般取扱所</td><td>?倍以上</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>製造所等</th><th>倍数</th></tr>
+          <tr><td>製造所</td><td class="ans-val">10倍以上</td></tr>
+          <tr><td>屋内貯蔵所</td><td class="ans-val">150倍以上</td></tr>
+          <tr><td>屋外タンク貯蔵所</td><td class="ans-val">200倍以上</td></tr>
+          <tr><td>屋外貯蔵所</td><td class="ans-val">100倍以上</td></tr>
+          <tr><td>給油取扱所</td><td class="ans-val">すべて</td></tr>
+          <tr><td>一般取扱所</td><td class="ans-val">10倍以上</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第8章 -->
+  <h2 class="chapter">第8章：危険物の性質に関する数値</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q21　第4類危険物の共通性質</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>液体の比重は水と比較してどうか？</li><li>蒸気は空気より重いか軽いか？</li><li>水に溶けない第4類危険物の水面に対する動きは？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">1より小さい</span>（水より軽いものが多い）</li>
+          <li><span class="ans-val">空気より重い</span>（蒸気比重 &gt; 1）</li>
+          <li><span class="ans-val">水面に広がる</span>（流出時の危険性が増大）</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q22　ガソリンの数値</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>引火点</li><li>発火点</li><li>燃焼範囲</li><li>蒸気比重</li><li>液体の比重</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>引火点：<span class="ans-val">－40℃以下</span></li>
+          <li>発火点：<span class="ans-val">約300℃</span></li>
+          <li>燃焼範囲：<span class="ans-val">1.4～7.6%</span></li>
+          <li>蒸気比重：<span class="ans-val">3～4</span></li>
+          <li>比重：<span class="ans-val">0.65～0.75</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q23　灯油の数値</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>引火点</li><li>発火点</li><li>燃焼範囲</li><li>沸点</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>引火点：<span class="ans-val">40℃以上（40～70℃）</span></li>
+          <li>発火点：<span class="ans-val">約220℃</span></li>
+          <li>燃焼範囲：<span class="ans-val">1.1～6.0%</span></li>
+          <li>沸点：<span class="ans-val">145～270℃</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q24　エタノールの数値</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>引火点</li><li>発火点</li><li>燃焼範囲</li><li>沸点</li><li>指定数量</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>引火点：<span class="ans-val">13℃</span></li>
+          <li>発火点：<span class="ans-val">約363℃</span></li>
+          <li>燃焼範囲：<span class="ans-val">3.3～19%</span></li>
+          <li>沸点：<span class="ans-val">78℃</span></li>
+          <li>指定数量：<span class="ans-val">400 L</span>（アルコール類）</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q25　ジエチルエーテルの数値</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>引火点</li><li>発火点</li><li>燃焼範囲</li><li>沸点</li><li>指定数量</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>引火点：<span class="ans-val">－45℃</span></li>
+          <li>発火点：<span class="ans-val">約160℃</span></li>
+          <li>燃焼範囲：<span class="ans-val">1.9～48%</span></li>
+          <li>沸点：<span class="ans-val">35℃</span></li>
+          <li>指定数量：<span class="ans-val">50 L</span>（特殊引火物）</li>
+        </ol>
+        <div class="tip">💡 引火点最低・燃焼上限値最大（48%）・発火点も低い → 最も危険な物質の一つ</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q26　重油の数値</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>引火点（1種・2種・3種）</li><li>発火点</li><li>指定数量</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>引火点：<span class="ans-val">1種 60℃以上、2種 60℃以上、3種 70℃以上</span></li>
+          <li>発火点：<span class="ans-val">250～380℃</span></li>
+          <li>指定数量：<span class="ans-val">2,000 L</span>（非水溶性第三石油類）</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第9章 -->
+  <h2 class="chapter">第9章：申請・届出の期限</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q27　各申請・届出の期限</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <table>
+        <tr><th>内容</th><th>期限</th></tr>
+        <tr><td>製造所等の設置許可申請</td><td>?</td></tr>
+        <tr><td>完成検査前検査の申請</td><td>?</td></tr>
+        <tr><td>危険物保安監督者の選任・解任届</td><td>?</td></tr>
+        <tr><td>危険物保安統括管理者の選任・解任届</td><td>?</td></tr>
+        <tr><td>品名・数量・倍数変更届</td><td>?</td></tr>
+        <tr><td>製造所等の廃止届</td><td>?</td></tr>
+        <tr><td>危険物施設保安員の選任届</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>内容</th><th>期限</th></tr>
+          <tr><td>製造所等の設置許可申請</td><td class="ans-val">事前（工事開始前）</td></tr>
+          <tr><td>完成検査前検査の申請</td><td class="ans-val">工事完了前</td></tr>
+          <tr><td>危険物保安監督者の選任・解任届</td><td class="ans-val">遅滞なく（14日以内）</td></tr>
+          <tr><td>危険物保安統括管理者の選任・解任届</td><td class="ans-val">遅滞なく（14日以内）</td></tr>
+          <tr><td>品名・数量・倍数変更届</td><td class="ans-val">変更10日前まで</td></tr>
+          <tr><td>製造所等の廃止届</td><td class="ans-val">遅滞なく</td></tr>
+          <tr><td>危険物施設保安員の選任届</td><td class="ans-val">届出不要（内部選任のみ）</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第10章 -->
+  <h2 class="chapter">第10章：標識・掲示板</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q28　製造所等の標識サイズと色</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>標識の幅・高さは？</li><li>標識の地色・文字色は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">0.3 m以上×0.6 m以上</span></li>
+          <li><span class="ans-val">地色：白、文字：黒</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q29　危険物の掲示板の色</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>「火気厳禁」掲示板の地色・文字色は？</li><li>「給水禁水」掲示板の地色・文字色は？</li><li>「火気注意」掲示板の地色・文字色は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>「火気厳禁」：<span class="ans-val">地色：赤、文字：白</span></li>
+          <li>「給水禁水」：<span class="ans-val">地色：青、文字：白</span></li>
+          <li>「火気注意」：<span class="ans-val">地色：赤、文字：白</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第11章 -->
+  <h2 class="chapter">第11章：給油取扱所の数値</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q30　給油取扱所の基準</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>給油空地の間口・奥行きの最低寸法は？</li><li>専用タンクの最大容量は？</li><li>廃油タンクの最大容量は？</li><li>注油空地の最低寸法は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li>給油空地：<span class="ans-val">間口10 m以上、奥行き6 m以上</span></li>
+          <li>専用タンク：<span class="ans-val">容量制限なし</span>（ただし地下タンク）</li>
+          <li>廃油タンク：<span class="ans-val">10,000 L以下</span></li>
+          <li>注油空地：<span class="ans-val">間口4 m以上、奥行き6 m以上</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q31　セルフ給油取扱所</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>1回の連続給油量の上限は？（ガソリン）</li><li>給油ノズルの自動停止機能は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">100 L以下</span></li>
+          <li><span class="ans-val">満タン時に自動停止</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第12〜14章 -->
+  <h2 class="chapter">第12章：危険物輸送の数値</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q32　危険物移送の基準</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>タンクローリーで24時間以上移送する場合の交代要員は？</li><li>移送開始前に確認する書類は？</li><li>移送経路は事前に何に通報するか？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">2名以上（交代運転者が必要）</span></li>
+          <li><span class="ans-val">完成検査済証・定期点検記録・保安検査記録</span></li>
+          <li><span class="ans-val">出発地を管轄する消防機関</span>（移送届）</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="chapter">第13章：電気設備・静電気対策</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q33　静電気・電気設備</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text"><ol><li>危険物設備の接地（アース）の目的は？</li><li>電気設備に必要な構造は？</li><li>静電気除去のための接地の抵抗値目安は？</li></ol></div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">静電気の蓄積防止</span></li>
+          <li><span class="ans-val">防爆構造</span>（爆発防止）</li>
+          <li><span class="ans-val">10⁶ Ω以下</span>（100万オーム以下）</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="chapter">第14章：混載禁止</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q34　第4類危険物と混載禁止の類</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text">第4類危険物と混載（同一車両での輸送）が禁止される類を答えよ。</div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <p><span class="ans-val">第1類・第2類・第3類・第5類・第6類</span>と混載禁止</p>
+        <div class="tip">💡 第4類同士は混載可能<br>原則として「他の類との混載は禁止」と覚える</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第15章 -->
+  <h2 class="chapter">第15章：仕上げ総合問題</h2>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q35【総合】空欄補充</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text">
+        <ol>
+          <li>特殊引火物の定義は発火点（　）℃以下、または引火点（　）℃以下かつ沸点（　）℃以下。</li>
+          <li>乙種の科目免除を受けるには、既取得の乙種免状が（　）種類以上必要。</li>
+          <li>製造所等を設置するには（　）の許可が必要。</li>
+          <li>仮貯蔵・仮取扱いは（　）の承認を受け、（　）日以内に限る。</li>
+        </ol>
+      </div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">発火点100℃以下</span>、または<span class="ans-val">引火点－20℃以下かつ沸点40℃以下</span></li>
+          <li><span class="ans-val">1種類以上</span>（「危険物の性質と火災予防」「危険物の消火方法」が免除）</li>
+          <li><span class="ans-val">市町村長等（都道府県知事・市町村長）</span></li>
+          <li><span class="ans-val">消防長または消防署長</span>の承認、<span class="ans-val">10日以内</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q36【総合】物質の区分・引火点・指定数量</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <table>
+        <tr><th>物質</th><th>区分</th><th>引火点</th><th>指定数量</th></tr>
+        <tr><td>ガソリン</td><td>?</td><td>?</td><td>?</td></tr>
+        <tr><td>灯油</td><td>?</td><td>?</td><td>?</td></tr>
+        <tr><td>軽油</td><td>?</td><td>?</td><td>?</td></tr>
+        <tr><td>エタノール</td><td>?</td><td>?</td><td>?</td></tr>
+        <tr><td>酢酸</td><td>?</td><td>?</td><td>?</td></tr>
+        <tr><td>グリセリン</td><td>?</td><td>?</td><td>?</td></tr>
+      </table>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <table>
+          <tr><th>物質</th><th>区分</th><th>引火点</th><th>指定数量</th></tr>
+          <tr><td>ガソリン</td><td class="ans-val">第一石油類（非水溶性）</td><td class="ans-val">－40℃以下</td><td class="ans-val">200 L</td></tr>
+          <tr><td>灯油</td><td class="ans-val">第二石油類（非水溶性）</td><td class="ans-val">40℃以上</td><td class="ans-val">1,000 L</td></tr>
+          <tr><td>軽油</td><td class="ans-val">第二石油類（非水溶性）</td><td class="ans-val">45℃以上</td><td class="ans-val">1,000 L</td></tr>
+          <tr><td>エタノール</td><td class="ans-val">アルコール類</td><td class="ans-val">13℃</td><td class="ans-val">400 L</td></tr>
+          <tr><td>酢酸</td><td class="ans-val">第二石油類（水溶性）</td><td class="ans-val">39℃</td><td class="ans-val">2,000 L</td></tr>
+          <tr><td>グリセリン</td><td class="ans-val">第三石油類（水溶性）</td><td class="ans-val">160℃</td><td class="ans-val">4,000 L</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="q-block">
+    <div class="q-header"><span>Q37【総合】正誤問題</span><button class="toggle-btn" onclick="toggle(this)">解答を見る</button></div>
+    <div class="q-body">
+      <div class="q-text">
+        <ol>
+          <li>ガソリン150 L・灯油900 Lを貯蔵する場合、指定数量未満なので規制対象外である。→ ○か×か？</li>
+          <li>移動タンクの容量は最大40,000 Lまで認められる。→ ○か×か？</li>
+          <li>防油堤の容量はタンク容量の100%以上必要である。→ ○か×か？</li>
+        </ol>
+      </div>
+      <div class="answer">
+        <div class="answer-label">【解答】</div>
+        <ol>
+          <li><span class="ans-val">×</span>　ガソリン倍数：150÷200＝0.75、灯油倍数：900÷1,000＝0.9、合計1.65倍 → 規制対象</li>
+          <li><span class="ans-val">×</span>　移動タンクの上限は <span class="ans-val">30,000 L（30 kL）</span></li>
+          <li><span class="ans-val">×</span>　防油堤の容量は <span class="ans-val">110%以上</span>（100%ではない）</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- 早見表 -->
+  <h2 class="chapter">重要数値 早見表</h2>
+  <table class="early-table">
+    <tr><th>項目</th><th>数値</th></tr>
+    <tr><td>特殊引火物の指定数量</td><td class="ans-val">50 L</td></tr>
+    <tr><td>第一石油類（非水溶性）指定数量</td><td class="ans-val">200 L</td></tr>
+    <tr><td>ガソリンの引火点</td><td class="ans-val">－40℃以下</td></tr>
+    <tr><td>ガソリンの燃焼範囲</td><td class="ans-val">1.4～7.6%</td></tr>
+    <tr><td>灯油の引火点</td><td class="ans-val">40℃以上</td></tr>
+    <tr><td>ジエチルエーテルの引火点</td><td class="ans-val">－45℃</td></tr>
+    <tr><td>ジエチルエーテルの燃焼上限</td><td class="ans-val">48%</td></tr>
+    <tr><td>移動タンク最大容量</td><td class="ans-val">30,000 L</td></tr>
+    <tr><td>移動タンク間仕切り間隔</td><td class="ans-val">4,000 L以下ごと</td></tr>
+    <tr><td>防油堤容量</td><td class="ans-val">110%以上</td></tr>
+    <tr><td>防油堤高さ</td><td class="ans-val">0.5 m以上</td></tr>
+    <tr><td>保安監督者の実務経験</td><td class="ans-val">6ヶ月以上</td></tr>
+    <tr><td>定期点検周期</td><td class="ans-val">1年に1回以上</td></tr>
+    <tr><td>定期点検記録保存期間</td><td class="ans-val">3年間</td></tr>
+    <tr><td>製造所の保安距離（住宅）</td><td class="ans-val">10 m以上</td></tr>
+    <tr><td>製造所の保安距離（学校等）</td><td class="ans-val">30 m以上</td></tr>
+    <tr><td>製造所の保安距離（文化財）</td><td class="ans-val">50 m以上</td></tr>
+    <tr><td>製造所の保有空地（10倍以下）</td><td class="ans-val">3 m以上</td></tr>
+    <tr><td>屋内貯蔵所の軒高</td><td class="ans-val">6 m未満</td></tr>
+    <tr><td>屋内貯蔵所の面積</td><td class="ans-val">1,000 m²以下</td></tr>
+    <tr><td>仮貯蔵・仮取扱の期間</td><td class="ans-val">10日以内</td></tr>
+    <tr><td>変更届出期限</td><td class="ans-val">10日前</td></tr>
+    <tr><td>給油空地（間口×奥行）</td><td class="ans-val">10 m×6 m</td></tr>
+  </table>
+
+  <p style="text-align:center;color:#888;font-size:0.8rem;margin-top:24px;">全37問（小問含む約80問）／乙種第4類危険物取扱者試験対応版</p>
+</div>
+
+<div class="toast" id="toast">📋 テキストをコピーしました！</div>
+
+<script>
+function toggle(btn) {
+  const answer = btn.closest('.q-block').querySelector('.answer');
+  const isOpen = answer.classList.contains('open');
+  answer.classList.toggle('open');
+  btn.textContent = isOpen ? '解答を見る' : '解答を隠す';
+}
+
+function copyAll() {
+  const lines = [];
+  lines.push('危険物乙4 数値暗記問題集');
+  lines.push('～試験頻出の数値を完全網羅 全37問～');
+  lines.push('');
+
+  document.querySelectorAll('.q-block').forEach(block => {
+    const header = block.querySelector('.q-header span').textContent.trim();
+    lines.push('■ ' + header);
+    const qText = block.querySelector('.q-text');
+    if (qText) lines.push(qText.innerText.trim());
+
+    const tables = block.querySelectorAll('table');
+    tables.forEach(t => lines.push(tableToText(t)));
+
+    const answer = block.querySelector('.answer');
+    if (answer) {
+      lines.push('【解答】');
+      lines.push(answer.innerText.trim());
+    }
+    lines.push('');
+  });
+
+  lines.push('■ 重要数値 早見表');
+  const earlyTable = document.querySelector('.early-table');
+  if (earlyTable) lines.push(tableToText(earlyTable));
+
+  const text = lines.join('\n');
+  navigator.clipboard.writeText(text).then(() => {
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2000);
+  });
+}
+
+function tableToText(table) {
+  const rows = [];
+  table.querySelectorAll('tr').forEach(tr => {
+    const cells = Array.from(tr.querySelectorAll('th,td')).map(c => c.textContent.trim());
+    rows.push(cells.join('\t'));
+  });
+  return rows.join('\n');
+}
+</script>
+</body>
+</html>
